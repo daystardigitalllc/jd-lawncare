@@ -7,17 +7,17 @@ Drafts for JD's approval. Nothing here is live. Every statement that only JD can
 The key phrase leads each title, because Google cuts titles at about 60 characters and the brand name at the end may be trimmed. That is acceptable. Character counts are in brackets.
 
 - **Home**
-  - Current: JD's Lawn & Landscaping
-  - Proposed: Clarksville, TN Landscapers | Clarksville, TN Landscapers & Hardscaping | JD's Lawn & Landscaping (67)
+  - Current: JD's Lawn & Landscaping | Clarksville, TN Landscapers
+  - Proposed: Clarksville, TN Landscapers & Hardscaping | JD's Lawn & Landscaping (67)
 - **/services/patios-hardscaping/**
-  - Current: Hardscaper in Clarksville, TN
-  - Proposed: Patios & Fire Pits | Paver Patios & Fire Pits in Clarksville, TN | JD's Lawn & Landscaping (69)
+  - Current: Hardscaper in Clarksville, TN | Patios & Fire Pits
+  - Proposed: Paver Patios & Fire Pits in Clarksville, TN | JD's Lawn & Landscaping (69)
 - **/services/retaining-walls/**
-  - Current: Retaining Wall Installation in Clarksville, TN
-  - Proposed: JD's Lawn & Landscaping | Retaining Walls in Clarksville, TN | JD's Lawn & Landscaping (60)
+  - Current: Retaining Wall Installation in Clarksville, TN | JD's Lawn & Landscaping
+  - Proposed: Retaining Walls in Clarksville, TN | JD's Lawn & Landscaping (60)
 - **/services/excavating/**
-  - Current: Excavating & Site Grading in Clarksville, TN
-  - Proposed: JD's Lawn & Landscaping | Excavating & Grading in Clarksville, TN | JD's Lawn & Landscaping (65)
+  - Current: Excavating & Site Grading in Clarksville, TN | JD's Lawn & Landscaping
+  - Proposed: Excavating & Grading in Clarksville, TN | JD's Lawn & Landscaping (65)
 - **/services/landscaping-design-build/**
   - Current: Garden Design & Landscape Build - Clarksville, TN
   - Proposed: Landscape Design & Build in Clarksville, TN | JD's Lawn & Landscaping (69)
