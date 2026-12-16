@@ -3,18 +3,36 @@ Drafts for JD's approval. Nothing here is live. Every statement that only JD can
 
 ## A. Safe to apply once approved (no new facts needed)
 
-### A1. Page titles (Rank Math). Character counts in brackets; Google shows about 60.
-| Page | Current | Proposed |
-| :--- | :--- | :--- |
-| `Home` | JD's Lawn & Landscaping | Clarksville, TN Landscapers | Clarksville, TN Landscapers & Hardscaping | JD's Lawn & Landscaping (67) |
-| `/services/patios-hardscaping/` | Hardscaper in Clarksville, TN | Patios & Fire Pits | Paver Patios & Fire Pits in Clarksville, TN | JD's Lawn & Landscaping (69) |
-| `/services/retaining-walls/` | Retaining Wall Installation in Clarksville, TN | JD's Lawn & Landscaping | Retaining Walls in Clarksville, TN | JD's Lawn & Landscaping (60) |
-| `/services/excavating/` | Excavating & Site Grading in Clarksville, TN | JD's Lawn & Landscaping | Excavating & Grading in Clarksville, TN | JD's Lawn & Landscaping (65) |
-| `/services/landscaping-design-build/` | Garden Design & Landscape Build - Clarksville, TN | Landscape Design & Build in Clarksville, TN | JD's Lawn & Landscaping (69) |
-| `/service-areas/sango/ (same pattern for the other four towns)` | Sango, TN - JD Lawn and Landscape | Landscaping & Excavating in Sango, TN | JD's Lawn & Landscaping (63) |
-| `/service-areas/` | Service Areas - JD Lawn and Landscape | Service Areas: Clarksville, TN & Nearby | JD's Lawn & Landscaping (65) |
-| `/blog/` | Blog - JD Lawn and Landscape | Landscaping & Hardscaping Tips | JD's Lawn & Landscaping (56) |
-| `Blog posts (pattern)` | <Post title> - JD Lawn and Landscape | <Post title> | JD's Lawn & Landscaping (38) |
+### A1. Page titles (Rank Math)
+The key phrase leads each title, because Google cuts titles at about 60 characters and the brand name at the end may be trimmed. That is acceptable. Character counts are in brackets.
+
+- **Home**
+  - Current: JD's Lawn & Landscaping
+  - Proposed: Clarksville, TN Landscapers | Clarksville, TN Landscapers & Hardscaping | JD's Lawn & Landscaping (67)
+- **/services/patios-hardscaping/**
+  - Current: Hardscaper in Clarksville, TN
+  - Proposed: Patios & Fire Pits | Paver Patios & Fire Pits in Clarksville, TN | JD's Lawn & Landscaping (69)
+- **/services/retaining-walls/**
+  - Current: Retaining Wall Installation in Clarksville, TN
+  - Proposed: JD's Lawn & Landscaping | Retaining Walls in Clarksville, TN | JD's Lawn & Landscaping (60)
+- **/services/excavating/**
+  - Current: Excavating & Site Grading in Clarksville, TN
+  - Proposed: JD's Lawn & Landscaping | Excavating & Grading in Clarksville, TN | JD's Lawn & Landscaping (65)
+- **/services/landscaping-design-build/**
+  - Current: Garden Design & Landscape Build - Clarksville, TN
+  - Proposed: Landscape Design & Build in Clarksville, TN | JD's Lawn & Landscaping (69)
+- **/service-areas/sango/ (same pattern for the other four towns)**
+  - Current: Sango, TN - JD Lawn and Landscape
+  - Proposed: Landscaping & Excavating in Sango, TN | JD's Lawn & Landscaping (63)
+- **/service-areas/**
+  - Current: Service Areas - JD Lawn and Landscape
+  - Proposed: Service Areas: Clarksville, TN & Nearby | JD's Lawn & Landscaping (65)
+- **/blog/**
+  - Current: Blog - JD Lawn and Landscape
+  - Proposed: Landscaping & Hardscaping Tips | JD's Lawn & Landscaping (56)
+- **Blog posts (pattern)**
+  - Current: <Post title> - JD Lawn and Landscape
+  - Proposed: <Post title> | JD's Lawn & Landscaping (38)
 
 Use one brand form everywhere: "JD's Lawn & Landscaping" (matches the site and schema; the Google profile found in searches reads "JD Lawn & Landscaping LLC", so confirm the legal and profile name).
 
