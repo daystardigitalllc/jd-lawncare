@@ -107,3 +107,11 @@ Live sweep after changes: the services, blog, service-area and hardscaping pages
 - **Real hardscape in the portfolio:** stone-block bed edging (3 photos), a gravel drive with timber edging, river rock beds, and drainage and trench work. **There is no real patio or retaining-wall photo.**
 - **Owner must confirm:** the firepit patio at dusk (`services-patios-1.jpg`) and the terraced retaining wall with patio (`services-walls-1.jpg`) look like stock or AI images, not JD's jobs. They appear on the portfolio, the services page and the patio and wall pages, and the portfolio says every project is a real homeowner's. If they are not real jobs, replace them with real photos and keep that claim honest. I left their alt text unchanged until JD confirms.
 - Not changed: the repo's static `portfolio.html`, which no longer matches the live gallery.
+
+## Dec 16, 2026: Section A published (live via REST)
+- Home: H1 now "Landscaping, Hardscaping & Excavating in Clarksville, TN"; hero description rewritten; hero stat "100% 5-Star Reviews" replaced with "Free On-Site Estimates".
+- Patios: "Silo Integration & Custom Landscaping" heading replaced; "stone-masons" wording replaced with "Our crew builds".
+- Rank Math titles set on 18 pages; descriptions set on patios, retaining walls and excavating.
+- Verified live afterward (titles, descriptions, headline, 200s); headless Chrome desktop and mobile render checked.
+- Not applied: hero image swap, patio banner swap (need JD's photo pick), and the testimonials-section "100% 5-Star Reviews" badge.
+- Rollback: WordPress page revisions, plus local backups of pre-edit pages and Rank Math values.
